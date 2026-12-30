@@ -28,7 +28,7 @@ jobs:
 
       - name: Read MSRV from Cargo.toml
         id: msrv
-        uses: actions-rust-lang/msrv@d3d2883c667da4f83d8af52be9f236ea3fcdd82c # main
+        uses: actions-rust-lang/msrv@70559eef26d9b27cbabf5d8aa1a886eabdb6b6e1 # main
 
       - name: Generate badge JSON
         env:
